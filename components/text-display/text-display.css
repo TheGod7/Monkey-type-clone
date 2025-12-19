@@ -1,0 +1,130 @@
+[data-container="app-container"] {
+  display: block;
+
+  width: 80vw;
+  font-family: "Fira Code", "JetBrains Mono", "Source Code Pro", Monaco,
+    monospace;
+  background-color: #282c34;
+  color: #abb2bf;
+  padding: 1rem 2.5rem 1rem 1rem;
+
+  font-size: 0.7rem;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+[data-container="line"] {
+  display: block;
+}
+
+[data-container="word"] {
+  white-space: pre;
+}
+
+[data-container="word"].kw {
+  color: #d16d9e;
+}
+[data-container="word"].fn {
+  color: #61afef;
+}
+[data-container="word"].var {
+  color: #f0c674;
+}
+[data-container="word"].string {
+  color: #98e379;
+}
+[data-container="word"].number {
+  color: #e5b86b;
+}
+[data-container="word"].comment {
+  color: #5c6370;
+  font-style: italic;
+}
+[data-container="word"].builtin {
+  color: #56d6c2;
+}
+[data-container="word"].op {
+  color: #56d6c2;
+}
+[data-container="word"].punct {
+  color: #abb2bf;
+}
+[data-container="word"].space {
+  color: #abb2bf;
+}
+[data-container="word"].template {
+  color: #e5b86b;
+}
+[data-container="word"].tag {
+  color: #f07178;
+}
+[data-container="word"].attr {
+  color: #e5b86b;
+}
+[data-container="word"].attr-value {
+  color: #98e379;
+}
+
+[data-container="letter"] {
+  color: #888;
+}
+
+[data-container="letter"].incorrect {
+  color: #ff6c6b;
+  border-radius: 2px;
+}
+
+[data-container="word"].space > [data-container="letter"].incorrect {
+  background-color: rgba(255, 108, 107, 0.2);
+  color: transparent;
+}
+
+[data-container="word"].enter > [data-container="letter"] {
+  display: inline-block;
+  vertical-align: bottom;
+  content: "";
+}
+
+[data-container="word"].enter > [data-container="letter"].incorrect {
+  position: relative;
+  background-color: rgba(255, 108, 107, 0.2);
+}
+
+[data-container="letter"].correct {
+  color: inherit;
+}
+
+[data-container="letter"][data-current="true"] {
+  position: relative;
+}
+
+[data-container="letter"][data-current="true"]::before {
+  content: "|";
+  position: absolute;
+
+  left: -65%;
+  top: 0;
+
+  width: 0;
+  overflow: visible;
+
+  font-family: "Fira Code", "JetBrains Mono", "Source Code Pro", Monaco,
+    monospace;
+  color: #ffcc00;
+
+  animation: blink 1s step-start infinite;
+  pointer-events: none;
+  font-style: normal;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monkey type</title>
+
+    <style>
+      :root {
+        color-scheme: dark light;
+      }
+
+      .app-wrapper {
+        display: flex;
+        user-select: none;
+        justify-content: center;
+        width: 100%;
+
+        overflow: hidden;
+      }
+      h1 {
+        text-align: center;
+        font-size: 3rem;
+
+        font: 1em sans-serif;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Monkey type</h1>
+    <article class="app-wrapper">
+      <typing-app />
+    </article>
+    <script src="./components/typing-app/typing-app.js" type="module"></script>
+    <script
+      src="./components/typing-input/typing-input.js"
+      type="module"
+    ></script>
+    <script
+      src="./components/typing-stats/typing-stats.js"
+      type="module"
+    ></script>
+    <script
+      src="./components/text-display/text-display.js"
+      type="module"
+    ></script>
+  </body>
+</html>
